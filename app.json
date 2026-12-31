@@ -1,0 +1,68 @@
+{
+  "slug": "umh3652",
+  "name": "umh3652",
+  "tagline": "Cirugía en la urgencia y emergencia médicas I (UMH 3652)",
+  "description": "Seis laboratorios interactivos y un simulacro de examen: clases del shock hemorrágico e índice de shock, profilaxis antitetánica, ley de Ohm y monitorización en lesiones eléctricas, Gustilo-Anderson con profilaxis antibiótica, trauma penetrante de cuello y volet costal con débito del hemotórax. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3652 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "Del lugar del accidente *al quirófano*",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "layers",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3652 · Surgery in medical urgencies and emergencies I"
+    },
+    "pt": {
+      "title": "umh3652 · Cirurgia na urgência e emergência médicas I"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Antonio F. Compañ Rosique",
+      "orcid": "0000-0002-8166-396X",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Asunción Candela Gomis",
+      "orcid": "0000-0002-7493-5218",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Luis Jorge Cerezal Garrido",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Valentín Núñez Rodríguez",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh3652: laboratorios interactivos de Cirugía en la urgencia y emergencia médicas I"
+version: "1.0.0"
+license: MIT
+url: "https://campusia-mastermedurgencias.github.io/umh3652/"
+repository-code: "https://github.com/campusia-mastermedurgencias/umh3652"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Compañ Rosique"
+    given-names: "Antonio F."
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-8166-396X"
+  - family-names: "Candela Gomis"
+    given-names: "Asunción"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-7493-5218"
+  - family-names: "Cerezal Garrido"
+    given-names: "Luis Jorge"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Núñez Rodríguez"
+    given-names: "Valentín"
+    affiliation: "Universidad Miguel Hernández de Elche"
