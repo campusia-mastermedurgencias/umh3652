@@ -2752,9 +2752,10 @@ function rt(x, l = LANG) {
 }
 const fillT = (s, a, l = LANG) => String(s).replace(/\{(\d+)\}/g, (m, i) => a && a[+i] !== undefined ? rt(a[+i], l) : m);
 const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+const oraciones = s => String(s).replace(/(\p{L}{2,}|\d)([.?!])(\s+)(\p{Ll})/gu, (m, a, p, e, c) => a + p + e + c.toUpperCase());   // mayúscula tras punto cuando una lista abre frase
 const plt = reto => LABS[reto.lab].retos[reto.pl];
-const enunciado = (reto, l = LANG) => cap(fillT(L(plt(reto).enun, l), reto.a, l));
-const solucion = (reto, l = LANG) => cap(fillT(L(plt(reto).sol, l), reto.solA, l));
+const enunciado = (reto, l = LANG) => oraciones(cap(fillT(L(plt(reto).enun, l), reto.a, l)));
+const solucion = (reto, l = LANG) => oraciones(cap(fillT(L(plt(reto).sol, l), reto.solA, l)));
 const pistaTxt = (reto, i) => cap(fillT(L(plt(reto).pistas[i]), reto.pistaA));
 const okTxt = (reto, l = LANG) => reto.tipo === 'om' ? cap(rt(reto.opc[reto.ok], l)) : reto.tipo === 'vf' ? rt(reto.ok ? LABS.meta.vf.v : LABS.meta.vf.f, l) : reto.tipo === 'num' ? fmtN(reto.ok) + ' ' + reto.unidad : rt(reto.solA[0], l);
 const temaDe = id => TEMAS.find(x => x.id === id);
